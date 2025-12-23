@@ -1,0 +1,14 @@
+C:\Projects\RpgGame\bin\Debug\net8.0\RpgGame.exe
+C:\Projects\RpgGame\bin\Debug\net8.0\RpgGame.deps.json
+C:\Projects\RpgGame\bin\Debug\net8.0\RpgGame.runtimeconfig.json
+C:\Projects\RpgGame\bin\Debug\net8.0\RpgGame.dll
+C:\Projects\RpgGame\bin\Debug\net8.0\RpgGame.pdb
+C:\Projects\RpgGame\obj\Debug\net8.0\RpgGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\RpgGame\obj\Debug\net8.0\RpgGame.AssemblyInfoInputs.cache
+C:\Projects\RpgGame\obj\Debug\net8.0\RpgGame.AssemblyInfo.cs
+C:\Projects\RpgGame\obj\Debug\net8.0\RpgGame.csproj.CoreCompileInputs.cache
+C:\Projects\RpgGame\obj\Debug\net8.0\RpgGame.dll
+C:\Projects\RpgGame\obj\Debug\net8.0\refint\RpgGame.dll
+C:\Projects\RpgGame\obj\Debug\net8.0\RpgGame.pdb
+C:\Projects\RpgGame\obj\Debug\net8.0\RpgGame.genruntimeconfig.cache
+C:\Projects\RpgGame\obj\Debug\net8.0\ref\RpgGame.dll

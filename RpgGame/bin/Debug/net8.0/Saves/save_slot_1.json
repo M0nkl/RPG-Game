@@ -1,0 +1,69 @@
+{
+  "SavedAt": "2025-12-06T12:57:28.199196Z",
+  "Player": {
+    "Name": "Hero",
+    "Class": "Warrior",
+    "Level": 7,
+    "Experience": 430,
+    "MaxHp": 180,
+    "CurrentHp": 179,
+    "Attack": 22,
+    "Defense": 14,
+    "Inventory": [
+      {
+        "Id": "2ee515f7-6686-4a3c-b766-6d26a67a5086",
+        "Name": "Small Health Potion",
+        "Type": "Consumable",
+        "HealAmount": 30,
+        "AttackBonus": 0,
+        "DefenseBonus": 0,
+        "HpBonus": 0
+      },
+      {
+        "Id": "ace0e9af-88b7-4ec4-a3d1-2937beee028d",
+        "Name": "Small Health Potion",
+        "Type": "Consumable",
+        "HealAmount": 30,
+        "AttackBonus": 0,
+        "DefenseBonus": 0,
+        "HpBonus": 0
+      },
+      {
+        "Id": "1408025a-9733-48f8-85c3-0e8ff0dc6333",
+        "Name": "Small Health Potion",
+        "Type": "Consumable",
+        "HealAmount": 30,
+        "AttackBonus": 0,
+        "DefenseBonus": 0,
+        "HpBonus": 0
+      },
+      {
+        "Id": "cc6dc405-c733-4f3c-a829-2baafa5ae9b0",
+        "Name": "Small Health Potion",
+        "Type": "Consumable",
+        "HealAmount": 30,
+        "AttackBonus": 0,
+        "DefenseBonus": 0,
+        "HpBonus": 0
+      },
+      {
+        "Id": "8b5c5a71-0259-431d-b6c6-a3d1c57a9f7d",
+        "Name": "Small Health Potion",
+        "Type": "Consumable",
+        "HealAmount": 30,
+        "AttackBonus": 0,
+        "DefenseBonus": 0,
+        "HpBonus": 0
+      },
+      {
+        "Id": "3682ccfc-ce9f-4d63-b524-dc4548473ce3",
+        "Name": "Small Health Potion",
+        "Type": "Consumable",
+        "HealAmount": 30,
+        "AttackBonus": 0,
+        "DefenseBonus": 0,
+        "HpBonus": 0
+      }
+    ]
+  }
+}
